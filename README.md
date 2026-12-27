@@ -22,16 +22,13 @@ Research projects in political science and public policy.
 
 *With Artem Baranchuk, Ellis Langham and Paula Costa dos Santos*
 
-**Question:** How is sustained inflation related to incumbent performance in presidential elections?
+**Question:** How is inflation related to incumbent party performance in presidential elections?
 
-**Data and methods:** 283 presidential elections in 57 democracies (1976–2023), combining the National Elections Database, the Database of Political Institutions, World Bank inflation data and V-Dem. Estimated with OLS, linear probability and probit models.
+**Data and methods:** 283 presidential elections in 57 democracies (1975–2023), combining the National Elections Database, the Database of Political Institutions, World Bank inflation data and V-Dem, estimated with OLS, linear probability and probit models.
 
-**Findings:** Each additional percentage point of four-year average inflation is associated with:
+**Findings:** A statistically significant negative relationship between inflation and incumbent party performance: a one-percentage point increase in four-year average rolling inflation is associated with a ~0.5% lower chance of re-election, and a 0.15% lower vote-share among incumbents who won re-election. 
 
-- a 0.44 to 0.52 percentage point lower probability that the incumbent party wins
-- a 0.15 point smaller vote share among incumbent parties that do win
-
-**Limitations:** The models do not include other economic or political controls, so the results are not causal. Inflation explains only about 2% of the variation in outcomes.
+**Limitations:** There are no economic or political control variables in the model, coding of incumbents is weird and shifts in countries without established party systems. 
 
 [Paper](https://github.com/mihirmsingh/Inflation-and-Elections-Paper/blob/HEAD/InflationElectionsProj.pdf) · [Repository](https://github.com/mihirmsingh/Inflation-and-Elections-Paper)
 
