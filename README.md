@@ -6,17 +6,17 @@ Research projects in political science and public policy.
 
 *With Lily Liau*
 
-**Question:** Does a citizen’s perception of government corruption affect their likelihood of voting?
+**Question:** Does a citizen’s perception of government corruption affect their likelihood to voting?
 
-**Data and methods:** 2017 World Values Survey data for the United States (2,419 respondents), analyzed with linear probability and probit models.
+**Data and methods:** 2017 World Values Survey data for the United States, analyzed with linear probability and probit models.
 
-**Findings:** After adding controls and an interaction with political interest, the relationship between perceived corruption and voting depends on how interested a person is in politics. The gap in predicted voting between politically interested and uninterested respondents widens as perceived corruption rises. Without controls, there is no significant relationship.
+**Findings:** we find a statistically significant relationship between perceived corruption and voting propensity, in both LPM and probit regressions: a one-point increase in perceived corruption (1-10 scale) corresponds with a 2% increase in likelihood to vote.
 
-**Limitations:** The results are associational. The sample reports voting far more often than actual turnout would suggest, so it may not generalize to the U.S. population.
+**Limitations:** WVS reported turnout is over 80%, far higher than the ~55% normal for American Presidential elections. There is also potential reverse causality, where voter participation shapes views on government, not vice-versa.
 
 [Paper](https://github.com/mihirmsingh/Corruption-and-Voter-Participation-Paper/blob/HEAD/CorruptionVoting.pdf) · [Repository](https://github.com/mihirmsingh/Corruption-and-Voter-Participation-Paper)
 
-**Tools:** R, R Markdown
+**Tools:** R
 
 ## Inflation and Presidential Elections
 
@@ -32,7 +32,7 @@ Research projects in political science and public policy.
 
 [Paper](https://github.com/mihirmsingh/Inflation-and-Elections-Paper/blob/HEAD/InflationElectionsProj.pdf) · [Repository](https://github.com/mihirmsingh/Inflation-and-Elections-Paper)
 
-**Tools:** Python, Jupyter Notebook
+**Tools:** Python, R
 
 ---
 
