@@ -1,2 +1,1 @@
-# mihirmsingh.github.io
-My portfolio
+# Mihir's Portfolio
