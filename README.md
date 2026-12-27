@@ -35,9 +35,3 @@ Research projects in political science and public policy.
 **Tools:** Python, R
 
 ---
-
-[GitHub profile](https://github.com/mihirmsingh)
-
-Paper · Repository
-
-Tools: Python, Jupyter Notebook
